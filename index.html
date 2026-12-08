@@ -332,6 +332,15 @@ body.cur-on .cring,body.cur-on .cdot{opacity:1}
 .job .org{color:var(--mute);margin:4px 0 12px}
 .job ul{margin:0;padding-inline-start:18px;columns:2;column-gap:32px}
 .job li{margin-bottom:6px;break-inside:avoid}
+.ladder{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;list-style:none;margin:0 0 16px;padding:0}
+.ladder li{position:relative;display:flex;flex-direction:column;margin:0;padding:6px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);line-height:1.3}
+.ladder li b{font-family:var(--D);font-size:15px}
+.ladder li span{color:var(--mute);font-size:13px}
+.ladder li.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--bg))}
+.ladder li+li::before{content:"→";position:absolute;inset-inline-start:-23px;top:50%;transform:translateY(-50%);color:var(--c);font-weight:700}
+html[dir=rtl] .ladder li+li::before{content:"←"}
+footer .acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+footer .acts .btn{margin-bottom:0}
 
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .sk{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
@@ -365,6 +374,8 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
 .msgs{height:360px}.m{max-width:94%}
 .graph{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}.n-q{grid-column:1/3;grid-row:1}.n-r{grid-column:1/3;grid-row:2}.n-m{grid-column:1;grid-row:3}.n-g{grid-column:2;grid-row:3}.n-v{grid-column:1/3;grid-row:4}.n-a{grid-column:1/3;grid-row:5}.gdesc{grid-template-columns:minmax(0,1fr)}
 .mini{grid-template-columns:minmax(0,1fr)}
+.ladder{flex-direction:column;align-items:flex-start;gap:24px}
+.ladder li+li::before,html[dir=rtl] .ladder li+li::before{content:"↓";inset-inline-start:18px;top:-23px;transform:none}
 .brand{display:none}
 .me{flex-direction:column;align-items:flex-start;margin-top:30px}.me h1{font-size:42px}.links{margin-inline-start:0}
 .role{min-height:2.6em}
@@ -408,6 +419,7 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
     <p class="intro">AI-first NetSuite consultant. I build SuiteScript customizations and integrations for Order-to-Cash, Procure-to-Pay and tax compliance, including India GST e-invoicing and UAE e-invoicing, Salesforce sync, data migrations and AI tools that use MCP and RAG.</p>
     <div class="cta">
       <a class="btn main" href="mailto:Shaan2000.kr@gmail.com?subject=Opportunity%20for%20NetSuite%20Technical%20Consultant">Hire me</a>
+      <a class="btn" href="Shantanu-Kumar-NetSuite-Resume.pdf" download>Download resume</a>
       <a class="btn" href="#ai">How I use AI</a>
       <a class="btn" href="https://www.linkedin.com/in/shantanu-kumar-netsuite">LinkedIn</a>
       <a class="btn" href="https://github.com/ShaanNetsuiteConsultant">GitHub</a>
@@ -432,14 +444,15 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
   <div class="about">
     <div>
       <h2>I speak both finance and SuiteScript</h2>
-      <p style="margin-top:18px">I have spent <b>4+ years</b> on Oracle NetSuite, starting in support and implementation and now working as an Associate Consultant at <b>Rostan Technologies</b>. I sit between finance teams and code. I turn a BRD into a solution design, build it in SuiteScript 2.x, deploy it with SDF, and stay with it through UAT and go-live.</p>
+      <p style="margin-top:18px">I have spent <b>4+ years</b> on Oracle NetSuite, starting in support and implementation. I joined <b>Rostan Technologies</b> as an intern and rose to Associate Consultant within 12 months. I sit between finance teams and code. I turn a BRD into a solution design, build it in SuiteScript 2.x, deploy it with SDF, and stay with it through UAT and go-live.</p>
       <p>Most of my work removes manual steps from <b>O2C and P2P</b> and keeps companies <b>tax compliant</b>. That includes India GST e-invoicing and returns through Taxilla, UAE e-invoicing in the PINT AE format, Salesforce to NetSuite order sync and end-to-end <b>data migrations</b>.</p>
       <p>I also build <b>AI-based tools</b> with RAG, MCP, LangChain and LangGraph to automate workflows and analyse ERP data. I mentor junior developers and work with clients across time zones.</p>
     </div>
     <dl class="info">
-      <div><dt>Current role</dt><dd>NetSuite Associate Consultant</dd></div>
+      <div><dt>Current role</dt><dd>Associate Consultant, Oracle NetSuite Practice</dd></div>
       <div><dt>Company</dt><dd>Rostan Technologies</dd></div>
       <div><dt>Experience</dt><dd>4+ years</dd></div>
+      <div><dt>Career growth</dt><dd class="g">Intern to Associate Consultant in 12 months</dd></div>
       <div><dt>Certifications</dt><dd>11, incl. 4 Oracle NetSuite</dd></div>
       <div><dt>Education</dt><dd>MCA, Galgotias University</dd></div>
       <div><dt>Location</dt><dd>Gurugram, Haryana</dd></div>
@@ -531,8 +544,13 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
   <p class="lead">4+ years in client-facing, techno-functional NetSuite roles covering requirements, solution design, build, UAT and production support.</p>
   <div class="tl">
     <article class="job now" style="--c:var(--o2c)">
-      <div class="top"><h3>NetSuite Associate Consultant</h3><span class="when">Jun 2024 to present</span></div>
+      <div class="top"><h3>Associate Consultant, Oracle NetSuite Practice</h3><span class="when">Dec 2024 to present</span></div>
       <p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram · Hybrid</p>
+      <ol class="ladder" aria-label="Career progression at ROSTAN Technologies">
+        <li><b>Intern</b><span>Dec 2023</span></li>
+        <li><b>Trainee</b><span>Jun 2024</span></li>
+        <li class="on"><b>Associate Consultant</b><span>Dec 2024</span></li>
+      </ol>
       <ul>
         <li>Implemented the Taxilla GST integration for inward and outward transactions, with automated month-end processing and reconciliation reporting.</li>
         <li>Led end-to-end data migrations: cleansing, validation, transformation, CSV imports and reconciliation.</li>
@@ -547,6 +565,10 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
         <li>Mentor junior developers and work with clients across time zones.</li>
       </ul>
     </article>
+    <div class="mini">
+      <article class="job sm" style="--c:var(--o2c)"><div class="top"><h3>Trainee, Oracle NetSuite Practice</h3><span class="when">Jun to Nov 2024</span></div><p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram</p><p>Moved into technical delivery: Suitelets, Client Scripts and RESTlets for client enhancements, production support, and SuiteCloud practices such as governance-limit tuning, code reviews and sandbox-to-production releases. Promoted to Associate Consultant within 6 months.</p></article>
+      <article class="job sm" style="--c:var(--o2c)"><div class="top"><h3>Intern, Oracle NetSuite Practice</h3><span class="when">Dec 2023 to May 2024</span></div><p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram</p><p>Learned NetSuite functional modules end to end (O2C, P2P, R2R and inventory), configured subsidiaries, chart of accounts, roles and approval routing, and supported consultants with requirement gathering, CSV imports and UAT.</p></article>
+    </div>
     <article class="job" style="--c:var(--p2p)">
       <div class="top"><h3>Software Engineer, NetSuite Developer</h3><span class="when">Nov 2022 to Nov 2023</span></div>
       <p class="org">Innovative Digitech Services · Noida · On-site · NetSuite with Salesforce Sales Cloud integration</p>
@@ -585,7 +607,7 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
 <footer class="band" id="contact"><div class="wrap">
   <h2>Hiring a NetSuite developer?</h2>
   <p>I am open to on-site, hybrid and remote roles, in India or abroad. Email me and I will reply within a day.</p>
-  <button class="btn" id="copy" type="button">Copy email address</button>
+  <div class="acts"><button class="btn" id="copy" type="button">Copy email address</button><a class="btn" href="Shantanu-Kumar-NetSuite-Resume.pdf" download>Download resume</a></div>
   <div class="row">
     <div><small>Email</small><a href="mailto:Shaan2000.kr@gmail.com">Shaan2000.kr@gmail.com</a></div>
     <div><small>Phone</small><a href="tel:+916204239829">+91 62042 39829</a></div>

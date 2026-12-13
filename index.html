@@ -304,7 +304,7 @@ body.cur-on .cring,body.cur-on .cdot{opacity:1}
 .card.dim{opacity:.22;transform:scale(.98)}
 .card.flash{animation:flash 1.4s ease-out}
 @keyframes flash{0%,40%{border-color:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 40%,transparent)}}
-.card .k{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:12px}
+.card .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;align-items:start;margin-bottom:12px}
 .card h3{font-size:22px}
 .card .lane-l{font-size:13px;font-weight:600;color:var(--c);white-space:nowrap;border:1px solid var(--c);border-radius:99px;padding:1px 10px}
 .card dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px 14px;font-size:15px;position:relative}
@@ -444,7 +444,7 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
   <div class="about">
     <div>
       <h2>I speak both finance and SuiteScript</h2>
-      <p style="margin-top:18px">I have spent <b>3.5+ years</b> on Oracle NetSuite, starting in support and implementation. I joined <b>Rostan Technologies</b> as an intern and rose to Associate Consultant within 12 months. I sit between finance teams and code. I turn a BRD into a solution design, build it in SuiteScript 2.x, deploy it with SDF, and stay with it through UAT and go-live.</p>
+      <p style="margin-top:18px">I have spent <b>3.5+ years</b> on Oracle NetSuite, starting in support and implementation. I joined <b>Rostan Technologies</b> as a trainee and was promoted to Associate Consultant within 6 months. I sit between finance teams and code. I turn a BRD into a solution design, build it in SuiteScript 2.x, deploy it with SDF, and stay with it through UAT and go-live.</p>
       <p>Most of my work removes manual steps from <b>O2C and P2P</b> and keeps companies <b>tax compliant</b>. That includes India GST e-invoicing and returns through Taxilla, UAE e-invoicing in the PINT AE format, Salesforce to NetSuite order sync and end-to-end <b>data migrations</b>.</p>
       <p>I also build <b>AI-based tools</b> with RAG, MCP, LangChain and LangGraph to automate workflows and analyse ERP data. I mentor junior developers and work with clients across time zones.</p>
     </div>
@@ -452,7 +452,7 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
       <div><dt>Current role</dt><dd>Associate Consultant, Oracle NetSuite Practice</dd></div>
       <div><dt>Company</dt><dd>Rostan Technologies</dd></div>
       <div><dt>Experience</dt><dd>3.5+ years</dd></div>
-      <div><dt>Career growth</dt><dd class="g">Intern to Associate Consultant in 12 months</dd></div>
+      <div><dt>Career growth</dt><dd class="g">Trainee to Associate Consultant in 6 months</dd></div>
       <div><dt>Certifications</dt><dd>11, incl. 4 Oracle NetSuite</dd></div>
       <div><dt>Education</dt><dd>MCA, Galgotias University</dd></div>
       <div><dt>Location</dt><dd>Gurugram, Haryana</dd></div>
@@ -547,12 +547,12 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
       <div class="top"><h3>Associate Consultant, Oracle NetSuite Practice</h3><span class="when">Dec 2024 to present</span></div>
       <p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram · Hybrid</p>
       <ol class="ladder" aria-label="Career progression at ROSTAN Technologies">
-        <li><b>Intern</b><span>Dec 2023</span></li>
         <li><b>Trainee</b><span>Jun 2024</span></li>
         <li class="on"><b>Associate Consultant</b><span>Dec 2024</span></li>
       </ol>
       <ul>
         <li>Implemented the Taxilla GST integration for inward and outward transactions, with automated month-end processing and reconciliation reporting.</li>
+        <li>Implemented NetSuite for clients moving off Tally in manufacturing, healthcare, finance and CRM: migrated opening balances, customers, vendors and open invoices, set up Record-to-Report, and went live on time.</li>
         <li>Led end-to-end data migrations: cleansing, validation, transformation, CSV imports and reconciliation.</li>
         <li>Built UAE e-invoicing from NetSuite in the PINT AE format through an Accredited Service Provider.</li>
         <li>Built the Salesforce to NetSuite O2C integration with RESTlets and Map/Reduce.</li>
@@ -566,8 +566,8 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
       </ul>
     </article>
     <div class="mini">
-      <article class="job sm" style="--c:var(--o2c)"><div class="top"><h3>Trainee, Oracle NetSuite Practice</h3><span class="when">Jun to Nov 2024</span></div><p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram</p><p>Moved into technical delivery: Suitelets, Client Scripts and RESTlets for client enhancements, production support, and SuiteCloud practices such as governance-limit tuning, code reviews and sandbox-to-production releases. Promoted to Associate Consultant within 6 months.</p></article>
-      <article class="job sm" style="--c:var(--o2c)"><div class="top"><h3>Intern, Oracle NetSuite Practice</h3><span class="when">Dec 2023 to May 2024</span></div><p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram</p><p>Learned NetSuite functional modules end to end (O2C, P2P, R2R and inventory), configured subsidiaries, chart of accounts, roles and approval routing, and supported consultants with requirement gathering, CSV imports and UAT.</p></article>
+      <article class="job sm" style="--c:var(--o2c)"><div class="top"><h3>Trainee, Oracle NetSuite Practice</h3><span class="when">Jun to Nov 2024</span></div><p class="org">ROSTAN Technologies Pvt. Ltd. · Gurugram</p><p>Built Suitelets, Client Scripts and RESTlets for client enhancements, handled production support, and followed SuiteCloud practices such as governance-limit tuning, code reviews and sandbox-to-production releases. Promoted to Associate Consultant within 6 months.</p></article>
+      <article class="job sm" style="--c:var(--tax)"><div class="top"><h3>Career break: upskilling</h3><span class="when">Dec 2023 to May 2024</span></div><p class="org">Self-directed</p><p>Completed Oracle Academy Database Programming with SQL (Dec 2023) and PL/SQL (Jan 2024) before joining Rostan.</p></article>
     </div>
     <article class="job" style="--c:var(--p2p)">
       <div class="top"><h3>Desktop Support Engineer, NetSuite Support and Implementation</h3><span class="when">Nov 2022 to Nov 2023</span></div>
@@ -662,6 +662,11 @@ const projects=[
    b:["Mapping of NetSuite invoice, TRN and VAT data to the PINT AE mandatory fields","Checks on TRN, tax category and totals before anything is sent","Integration that sends invoices to the ASP and stores the returned status on the transaction","Rejected invoices logged, corrected and resent from NetSuite"],
    r:"UAE invoices are generated, sent and tracked from inside NetSuite, ready for the mandatory rollout.",
    k:["SuiteScript 2.1","PINT AE / UBL XML","Peppol ASP","REST APIs","Multi-subsidiary"]},
+  {id:"p-tally",f:["impl"],l:"Implementation",c:"var(--tax)",t:"Tally to NetSuite implementation and data migration (R2R)",
+   p:"Small and mid-size companies in manufacturing, healthcare, finance and CRM ran their accounts in Tally and needed to move to NetSuite without losing their books.",
+   b:["Moved opening balances, customers, vendors and open invoices from Tally into NetSuite", "Cleansed, validated and imported the data with CSV imports, then reconciled it against Tally", "Set up the Record-to-Report (R2R) cycle in NetSuite for each client"],
+   r:"Every client went live on time, with opening balances in NetSuite that reconcile to Tally.",
+   k:["Implementation","Tally","Data Migration","CSV Import","Record to Report"]},
   {id:"p-kanex",f:["impl","o2c","p2p"],l:"Implementation",c:"var(--p2p)",t:"Kanex Fire: NetSuite implementation and data migration",
    p:"A fire protection equipment supplier needed NetSuite set up around its own transaction flows, with clean data moved over from legacy systems.",
    b:["Customized standard records, workflows and forms to fit the client's processes","Ran the full data migration: cleansing, validation, transformation, CSV imports and post-migration reconciliation","Configured transaction flows and custom record types for sales, purchasing and inventory","Also delivered the Taxilla GST integration and ongoing enhancements (Jun 2024 to present)"],
@@ -695,7 +700,7 @@ const projects=[
 ];
 const skills=[
   {h:"SuiteScript",c:"var(--o2c)",x:["SuiteScript 2.x","SuiteScript 1.0","Suitelet","RESTlet","Map/Reduce","User Event","Client Script","Mass Update"]},
-  {h:"Finance, tax and e-invoicing",c:"var(--tax)",x:["Order to Cash","Procure to Pay","AP/AR automation","Multi-subsidiary","India e-invoicing (IRN, QR)","Taxilla GSP","GSTR / GSTR-2B","SuiteTax India","UAE e-invoicing","PINT AE","Peppol ASP"]},
+  {h:"Finance, tax and e-invoicing",c:"var(--tax)",x:["Order to Cash","Procure to Pay","Record to Report","Tally to NetSuite migration","AP/AR automation","Multi-subsidiary","India e-invoicing (IRN, QR)","Taxilla GSP","GSTR / GSTR-2B","SuiteTax India","UAE e-invoicing","PINT AE","Peppol ASP"]},
   {h:"Integrations",c:"var(--p2p)",x:["REST APIs","SOAP APIs","OAuth 2.0","Token-Based Auth","Webhooks","Salesforce Sales Cloud","Celigo","Postman","JSON/XML"]},
   {h:"Platform",c:"var(--o2c)",x:["SuiteFlow","SuiteAnalytics","Saved Searches","Custom Records","Forms & Segments","SuiteBundler","SDF","CSV Import & Data Migration","Advanced PDF / FreeMarker","Dashboards","System architecture"]},
   {h:"AI and data",c:"var(--acc)",x:["MCP","RAG","LangChain","LangGraph","Claude","Celonis Process Mining","Power BI","Tableau","R"]},

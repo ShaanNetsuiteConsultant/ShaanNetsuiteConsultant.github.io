@@ -552,7 +552,7 @@ footer .btn{background:#fff;color:var(--acc);border-color:#fff;margin-bottom:22p
         <li class="on"><b>Associate Consultant</b><span>Dec 2024</span></li>
       </ol>
       <ul>
-        <li>Implemented the Taxilla GST integration for inward and outward transactions, with automated month-end processing and reconciliation reporting.</li>
+        <li>Took the Taxilla GST integration live for inward and outward processes: GSTR-1, GSTR-2B with ITC claim, GSTR-3B and PR vs IMS reconciliation, confirmed by the client.</li>
         <li>Implemented NetSuite for clients moving off Tally in manufacturing, healthcare, finance and CRM: migrated opening balances, customers, vendors and open invoices, set up Record-to-Report, and went live on time.</li>
         <li>Led end-to-end data migrations: cleansing, validation, transformation, CSV imports and reconciliation.</li>
         <li>Built UAE e-invoicing from NetSuite in the PINT AE format through an Accredited Service Provider.</li>
@@ -655,9 +655,9 @@ const lanes=[
 const projects=[
   {id:"p-in",f:["tax","int"],l:"India · GST",c:"var(--tax)",t:"India GST e-invoicing and returns through Taxilla",
    p:"Every B2B invoice needs an IRN and a signed QR code from the government's Invoice Registration Portal, and GST returns need clean data from NetSuite.",
-   b:["Taxilla GST integration for both outward (sales) and inward (purchase) transactions","E-invoices sent to the IRP through Taxilla, with IRN, acknowledgement number and signed QR written back and printed on the Advanced PDF","Automated month-end processing, with a manual push option for one-off transactions","Reconciliation reporting against GSTR and GSTR-2B, with failed submissions logged and retried"],
-   r:"GST compliance runs from inside NetSuite, with no re-entry on the government portal and month-end handled automatically.",
-   k:["SuiteScript 2.1","N/https","Taxilla","IRN / QR","GSTR-2B","SuiteTax"]},
+   b:["Taxilla GST integration for both outward (sales) and inward (purchase) transactions","E-invoices sent to the IRP through Taxilla, with IRN, acknowledgement number and signed QR written back and printed on the Advanced PDF","Automated month-end processing, with a manual push option for one-off transactions","Outward: GST-wise sales data uploaded, with reconciliation, error and upload reports, and GSTR-1 HTML and JSON-to-Excel files for filing","Inward: purchase data uploaded, with GSTR-2B, simplified reconciliation and confirm-matched reports, and ITC claim for the finance team","GSTR-3B HTML, JSON-to-Excel, offset liability and save-data reports, plus PR vs IMS reconciliation on the Taxilla API"],
+   r:"Live and confirmed by the client: GST filing and ITC claims run from inside NetSuite, with no re-entry on the government portal.",
+   k:["SuiteScript 2.1","N/https","Taxilla","IRN / QR","GSTR-1","GSTR-2B","GSTR-3B","IMS"]},
   {id:"p-ae",f:["tax","int"],l:"UAE · VAT",c:"var(--tax)",t:"UAE e-invoicing in the PINT AE format",
    p:"The UAE mandate requires invoices as structured PINT AE data, exchanged through an Accredited Service Provider (ASP) and reported to the FTA.",
    b:["Mapping of NetSuite invoice, TRN and VAT data to the PINT AE mandatory fields","Checks on TRN, tax category and totals before anything is sent","Integration that sends invoices to the ASP and stores the returned status on the transaction","Rejected invoices logged, corrected and resent from NetSuite"],
